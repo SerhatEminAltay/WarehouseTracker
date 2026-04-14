@@ -1,0 +1,74 @@
+[
+  {
+    "ContainingType": "WarehouseTracker.API.Controllers.BoxesController",
+    "Method": "GetAll",
+    "RelativePath": "api/Boxes",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WarehouseTracker.API.Controllers.BoxesController",
+    "Method": "AssignProduct",
+    "RelativePath": "api/Boxes/{boxId}/assign",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "boxId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "WarehouseTracker.Entities.DTOs.AssignProductRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WarehouseTracker.API.Controllers.BoxesController",
+    "Method": "UpdateStatus",
+    "RelativePath": "api/Boxes/{boxId}/status",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "boxId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "WarehouseTracker.Entities.DTOs.UpdateBoxStatusRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WarehouseTracker.API.Controllers.ProductsController",
+    "Method": "GetAll",
+    "RelativePath": "api/Products",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WarehouseTracker.API.Controllers.ShipmentController",
+    "Method": "GetSummary",
+    "RelativePath": "api/Shipment/summary",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

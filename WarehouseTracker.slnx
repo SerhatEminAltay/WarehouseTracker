@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Çözüm Öğeleri/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="WarehouseTracker.API/WarehouseTracker.API.csproj" Id="7cd68e86-ea75-4390-9013-66565b6f0bd7" />
+  <Project Path="WarehouseTracker.Business/WarehouseTracker.Business.csproj" Id="3786fd86-1096-4262-afba-9b357b1b703a" />
+  <Project Path="WarehouseTracker.Data/WarehouseTracker.Data.csproj" Id="f448e6d8-92a2-49af-92c6-a5eedc1daa61" />
+  <Project Path="WarehouseTracker.Entities/WarehouseTracker.Entities.csproj" Id="b55fe68a-8691-4bec-b820-d5b4993c557d" />
+  <Project Path="WarehouseTracker.WinForms/WarehouseTracker.WinForms.csproj" Id="a220a483-f019-4e65-a378-da92990dcb06" />
+</Solution>

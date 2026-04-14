@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "WarehouseTracker.WinForms/1.0.0": {
+        "dependencies": {
+          "WarehouseTracker.Entities": "1.0.0"
+        },
+        "runtime": {
+          "WarehouseTracker.WinForms.dll": {}
+        }
+      },
+      "WarehouseTracker.Entities/1.0.0": {
+        "runtime": {
+          "WarehouseTracker.Entities.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "WarehouseTracker.WinForms/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "WarehouseTracker.Entities/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,11 @@
+C:\Users\user\Desktop\WarehouseTracker\WarehouseTracker.Entities\bin\Debug\net10.0\WarehouseTracker.Entities.deps.json
+C:\Users\user\Desktop\WarehouseTracker\WarehouseTracker.Entities\bin\Debug\net10.0\WarehouseTracker.Entities.dll
+C:\Users\user\Desktop\WarehouseTracker\WarehouseTracker.Entities\bin\Debug\net10.0\WarehouseTracker.Entities.pdb
+C:\Users\user\Desktop\WarehouseTracker\WarehouseTracker.Entities\obj\Debug\net10.0\WarehouseTracker.Entities.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\WarehouseTracker\WarehouseTracker.Entities\obj\Debug\net10.0\WarehouseTracker.Entities.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\WarehouseTracker\WarehouseTracker.Entities\obj\Debug\net10.0\WarehouseTracker.Entities.AssemblyInfo.cs
+C:\Users\user\Desktop\WarehouseTracker\WarehouseTracker.Entities\obj\Debug\net10.0\WarehouseTracker.Entities.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\WarehouseTracker\WarehouseTracker.Entities\obj\Debug\net10.0\WarehouseTracker.Entities.dll
+C:\Users\user\Desktop\WarehouseTracker\WarehouseTracker.Entities\obj\Debug\net10.0\refint\WarehouseTracker.Entities.dll
+C:\Users\user\Desktop\WarehouseTracker\WarehouseTracker.Entities\obj\Debug\net10.0\WarehouseTracker.Entities.pdb
+C:\Users\user\Desktop\WarehouseTracker\WarehouseTracker.Entities\obj\Debug\net10.0\ref\WarehouseTracker.Entities.dll

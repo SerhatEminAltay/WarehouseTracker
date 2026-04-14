@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Yeni Profil",
+    "Projects": [
+      {
+        "Path": "WarehouseTracker.API\\WarehouseTracker.API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "WarehouseTracker.WinForms\\WarehouseTracker.WinForms.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

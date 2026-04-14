@@ -1,0 +1,597 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\WarehouseTracker\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{653EC8B6-E5B2-421F-B6E3-D089FD747120}|\u00C7\u00F6z\u00FCm \u00D6\u011Feleri{653EC8B6-E5B2-421F-B6E3-D089FD747120}|C:\\Users\\user\\Desktop\\WarehouseTracker\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{653EC8B6-E5B2-421F-B6E3-D089FD747120}|\u00C7\u00F6z\u00FCm \u00D6\u011Feleri{653EC8B6-E5B2-421F-B6E3-D089FD747120}|solutionrelative:README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F448E6D8-92A2-49AF-92C6-A5EEDC1DAA61}|WarehouseTracker.Data\\WarehouseTracker.Data.csproj|c:\\users\\user\\desktop\\warehousetracker\\warehousetracker.data\\seed\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F448E6D8-92A2-49AF-92C6-A5EEDC1DAA61}|WarehouseTracker.Data\\WarehouseTracker.Data.csproj|solutionrelative:warehousetracker.data\\seed\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B55FE68A-8691-4BEC-B820-D5B4993C557D}|WarehouseTracker.Entities\\WarehouseTracker.Entities.csproj|c:\\users\\user\\desktop\\warehousetracker\\warehousetracker.entities\\enums\\boxstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B55FE68A-8691-4BEC-B820-D5B4993C557D}|WarehouseTracker.Entities\\WarehouseTracker.Entities.csproj|solutionrelative:warehousetracker.entities\\enums\\boxstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A220A483-F019-4E65-A378-DA92990DCB06}|WarehouseTracker.WinForms\\WarehouseTracker.WinForms.csproj|c:\\users\\user\\desktop\\warehousetracker\\warehousetracker.winforms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A220A483-F019-4E65-A378-DA92990DCB06}|WarehouseTracker.WinForms\\WarehouseTracker.WinForms.csproj|solutionrelative:warehousetracker.winforms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A220A483-F019-4E65-A378-DA92990DCB06}|WarehouseTracker.WinForms\\WarehouseTracker.WinForms.csproj|c:\\users\\user\\desktop\\warehousetracker\\warehousetracker.winforms\\services\\apiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A220A483-F019-4E65-A378-DA92990DCB06}|WarehouseTracker.WinForms\\WarehouseTracker.WinForms.csproj|solutionrelative:warehousetracker.winforms\\services\\apiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CD68E86-EA75-4390-9013-66565B6F0BD7}|WarehouseTracker.API\\WarehouseTracker.API.csproj|c:\\users\\user\\desktop\\warehousetracker\\warehousetracker.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CD68E86-EA75-4390-9013-66565B6F0BD7}|WarehouseTracker.API\\WarehouseTracker.API.csproj|solutionrelative:warehousetracker.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A220A483-F019-4E65-A378-DA92990DCB06}|WarehouseTracker.WinForms\\WarehouseTracker.WinForms.csproj|c:\\users\\user\\desktop\\warehousetracker\\warehousetracker.winforms\\forms\\shipmentstatusform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A220A483-F019-4E65-A378-DA92990DCB06}|WarehouseTracker.WinForms\\WarehouseTracker.WinForms.csproj|solutionrelative:warehousetracker.winforms\\forms\\shipmentstatusform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A220A483-F019-4E65-A378-DA92990DCB06}|WarehouseTracker.WinForms\\WarehouseTracker.WinForms.csproj|c:\\users\\user\\desktop\\warehousetracker\\warehousetracker.winforms\\forms\\boxmanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A220A483-F019-4E65-A378-DA92990DCB06}|WarehouseTracker.WinForms\\WarehouseTracker.WinForms.csproj|solutionrelative:warehousetracker.winforms\\forms\\boxmanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A220A483-F019-4E65-A378-DA92990DCB06}|WarehouseTracker.WinForms\\WarehouseTracker.WinForms.csproj|C:\\Users\\user\\Desktop\\WarehouseTracker\\warehousetracker.winforms\\forms\\boxmanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A220A483-F019-4E65-A378-DA92990DCB06}|WarehouseTracker.WinForms\\WarehouseTracker.WinForms.csproj|solutionrelative:warehousetracker.winforms\\forms\\boxmanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A220A483-F019-4E65-A378-DA92990DCB06}|WarehouseTracker.WinForms\\WarehouseTracker.WinForms.csproj|c:\\users\\user\\desktop\\warehousetracker\\warehousetracker.winforms\\forms\\productlistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A220A483-F019-4E65-A378-DA92990DCB06}|WarehouseTracker.WinForms\\WarehouseTracker.WinForms.csproj|solutionrelative:warehousetracker.winforms\\forms\\productlistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A220A483-F019-4E65-A378-DA92990DCB06}|WarehouseTracker.WinForms\\WarehouseTracker.WinForms.csproj|c:\\users\\user\\desktop\\warehousetracker\\warehousetracker.winforms\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A220A483-F019-4E65-A378-DA92990DCB06}|WarehouseTracker.WinForms\\WarehouseTracker.WinForms.csproj|solutionrelative:warehousetracker.winforms\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A220A483-F019-4E65-A378-DA92990DCB06}|WarehouseTracker.WinForms\\WarehouseTracker.WinForms.csproj|C:\\Users\\user\\Desktop\\WarehouseTracker\\warehousetracker.winforms\\forms\\productlistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A220A483-F019-4E65-A378-DA92990DCB06}|WarehouseTracker.WinForms\\WarehouseTracker.WinForms.csproj|solutionrelative:warehousetracker.winforms\\forms\\productlistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A220A483-F019-4E65-A378-DA92990DCB06}|WarehouseTracker.WinForms\\WarehouseTracker.WinForms.csproj|C:\\Users\\user\\Desktop\\WarehouseTracker\\warehousetracker.winforms\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A220A483-F019-4E65-A378-DA92990DCB06}|WarehouseTracker.WinForms\\WarehouseTracker.WinForms.csproj|solutionrelative:warehousetracker.winforms\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CD68E86-EA75-4390-9013-66565B6F0BD7}|WarehouseTracker.API\\WarehouseTracker.API.csproj|c:\\users\\user\\desktop\\warehousetracker\\warehousetracker.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7CD68E86-EA75-4390-9013-66565B6F0BD7}|WarehouseTracker.API\\WarehouseTracker.API.csproj|solutionrelative:warehousetracker.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CD68E86-EA75-4390-9013-66565B6F0BD7}|WarehouseTracker.API\\WarehouseTracker.API.csproj|c:\\users\\user\\desktop\\warehousetracker\\warehousetracker.api\\controllers\\shipmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CD68E86-EA75-4390-9013-66565B6F0BD7}|WarehouseTracker.API\\WarehouseTracker.API.csproj|solutionrelative:warehousetracker.api\\controllers\\shipmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CD68E86-EA75-4390-9013-66565B6F0BD7}|WarehouseTracker.API\\WarehouseTracker.API.csproj|c:\\users\\user\\desktop\\warehousetracker\\warehousetracker.api\\controllers\\boxescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CD68E86-EA75-4390-9013-66565B6F0BD7}|WarehouseTracker.API\\WarehouseTracker.API.csproj|solutionrelative:warehousetracker.api\\controllers\\boxescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CD68E86-EA75-4390-9013-66565B6F0BD7}|WarehouseTracker.API\\WarehouseTracker.API.csproj|c:\\users\\user\\desktop\\warehousetracker\\warehousetracker.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CD68E86-EA75-4390-9013-66565B6F0BD7}|WarehouseTracker.API\\WarehouseTracker.API.csproj|solutionrelative:warehousetracker.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3786FD86-1096-4262-AFBA-9B357B1B703A}|WarehouseTracker.Business\\WarehouseTracker.Business.csproj|c:\\users\\user\\desktop\\warehousetracker\\warehousetracker.business\\services\\boxservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3786FD86-1096-4262-AFBA-9B357B1B703A}|WarehouseTracker.Business\\WarehouseTracker.Business.csproj|solutionrelative:warehousetracker.business\\services\\boxservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3786FD86-1096-4262-AFBA-9B357B1B703A}|WarehouseTracker.Business\\WarehouseTracker.Business.csproj|c:\\users\\user\\desktop\\warehousetracker\\warehousetracker.business\\services\\iboxservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3786FD86-1096-4262-AFBA-9B357B1B703A}|WarehouseTracker.Business\\WarehouseTracker.Business.csproj|solutionrelative:warehousetracker.business\\services\\iboxservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3786FD86-1096-4262-AFBA-9B357B1B703A}|WarehouseTracker.Business\\WarehouseTracker.Business.csproj|c:\\users\\user\\desktop\\warehousetracker\\warehousetracker.business\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3786FD86-1096-4262-AFBA-9B357B1B703A}|WarehouseTracker.Business\\WarehouseTracker.Business.csproj|solutionrelative:warehousetracker.business\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3786FD86-1096-4262-AFBA-9B357B1B703A}|WarehouseTracker.Business\\WarehouseTracker.Business.csproj|c:\\users\\user\\desktop\\warehousetracker\\warehousetracker.business\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3786FD86-1096-4262-AFBA-9B357B1B703A}|WarehouseTracker.Business\\WarehouseTracker.Business.csproj|solutionrelative:warehousetracker.business\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F448E6D8-92A2-49AF-92C6-A5EEDC1DAA61}|WarehouseTracker.Data\\WarehouseTracker.Data.csproj|c:\\users\\user\\desktop\\warehousetracker\\warehousetracker.data\\repositories\\boxrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F448E6D8-92A2-49AF-92C6-A5EEDC1DAA61}|WarehouseTracker.Data\\WarehouseTracker.Data.csproj|solutionrelative:warehousetracker.data\\repositories\\boxrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F448E6D8-92A2-49AF-92C6-A5EEDC1DAA61}|WarehouseTracker.Data\\WarehouseTracker.Data.csproj|c:\\users\\user\\desktop\\warehousetracker\\warehousetracker.data\\repositories\\iboxrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F448E6D8-92A2-49AF-92C6-A5EEDC1DAA61}|WarehouseTracker.Data\\WarehouseTracker.Data.csproj|solutionrelative:warehousetracker.data\\repositories\\iboxrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F448E6D8-92A2-49AF-92C6-A5EEDC1DAA61}|WarehouseTracker.Data\\WarehouseTracker.Data.csproj|c:\\users\\user\\desktop\\warehousetracker\\warehousetracker.data\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F448E6D8-92A2-49AF-92C6-A5EEDC1DAA61}|WarehouseTracker.Data\\WarehouseTracker.Data.csproj|solutionrelative:warehousetracker.data\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F448E6D8-92A2-49AF-92C6-A5EEDC1DAA61}|WarehouseTracker.Data\\WarehouseTracker.Data.csproj|c:\\users\\user\\desktop\\warehousetracker\\warehousetracker.data\\repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F448E6D8-92A2-49AF-92C6-A5EEDC1DAA61}|WarehouseTracker.Data\\WarehouseTracker.Data.csproj|solutionrelative:warehousetracker.data\\repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F448E6D8-92A2-49AF-92C6-A5EEDC1DAA61}|WarehouseTracker.Data\\WarehouseTracker.Data.csproj|c:\\users\\user\\desktop\\warehousetracker\\warehousetracker.data\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F448E6D8-92A2-49AF-92C6-A5EEDC1DAA61}|WarehouseTracker.Data\\WarehouseTracker.Data.csproj|solutionrelative:warehousetracker.data\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B55FE68A-8691-4BEC-B820-D5B4993C557D}|WarehouseTracker.Entities\\WarehouseTracker.Entities.csproj|c:\\users\\user\\desktop\\warehousetracker\\warehousetracker.entities\\dtos\\shipmentsummarydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B55FE68A-8691-4BEC-B820-D5B4993C557D}|WarehouseTracker.Entities\\WarehouseTracker.Entities.csproj|solutionrelative:warehousetracker.entities\\dtos\\shipmentsummarydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B55FE68A-8691-4BEC-B820-D5B4993C557D}|WarehouseTracker.Entities\\WarehouseTracker.Entities.csproj|c:\\users\\user\\desktop\\warehousetracker\\warehousetracker.entities\\dtos\\updateboxstatusrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B55FE68A-8691-4BEC-B820-D5B4993C557D}|WarehouseTracker.Entities\\WarehouseTracker.Entities.csproj|solutionrelative:warehousetracker.entities\\dtos\\updateboxstatusrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B55FE68A-8691-4BEC-B820-D5B4993C557D}|WarehouseTracker.Entities\\WarehouseTracker.Entities.csproj|c:\\users\\user\\desktop\\warehousetracker\\warehousetracker.entities\\dtos\\assignproductrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B55FE68A-8691-4BEC-B820-D5B4993C557D}|WarehouseTracker.Entities\\WarehouseTracker.Entities.csproj|solutionrelative:warehousetracker.entities\\dtos\\assignproductrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B55FE68A-8691-4BEC-B820-D5B4993C557D}|WarehouseTracker.Entities\\WarehouseTracker.Entities.csproj|c:\\users\\user\\desktop\\warehousetracker\\warehousetracker.entities\\dtos\\boxdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B55FE68A-8691-4BEC-B820-D5B4993C557D}|WarehouseTracker.Entities\\WarehouseTracker.Entities.csproj|solutionrelative:warehousetracker.entities\\dtos\\boxdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B55FE68A-8691-4BEC-B820-D5B4993C557D}|WarehouseTracker.Entities\\WarehouseTracker.Entities.csproj|c:\\users\\user\\desktop\\warehousetracker\\warehousetracker.entities\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B55FE68A-8691-4BEC-B820-D5B4993C557D}|WarehouseTracker.Entities\\WarehouseTracker.Entities.csproj|solutionrelative:warehousetracker.entities\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B55FE68A-8691-4BEC-B820-D5B4993C557D}|WarehouseTracker.Entities\\WarehouseTracker.Entities.csproj|c:\\users\\user\\desktop\\warehousetracker\\warehousetracker.entities\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B55FE68A-8691-4BEC-B820-D5B4993C557D}|WarehouseTracker.Entities\\WarehouseTracker.Entities.csproj|solutionrelative:warehousetracker.entities\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B55FE68A-8691-4BEC-B820-D5B4993C557D}|WarehouseTracker.Entities\\WarehouseTracker.Entities.csproj|c:\\users\\user\\desktop\\warehousetracker\\warehousetracker.entities\\models\\box.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B55FE68A-8691-4BEC-B820-D5B4993C557D}|WarehouseTracker.Entities\\WarehouseTracker.Entities.csproj|solutionrelative:warehousetracker.entities\\models\\box.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A220A483-F019-4E65-A378-DA92990DCB06}|WarehouseTracker.WinForms\\WarehouseTracker.WinForms.csproj|C:\\Users\\user\\Desktop\\WarehouseTracker\\warehousetracker.winforms\\forms\\shipmentstatusform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A220A483-F019-4E65-A378-DA92990DCB06}|WarehouseTracker.WinForms\\WarehouseTracker.WinForms.csproj|solutionrelative:warehousetracker.winforms\\forms\\shipmentstatusform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3786FD86-1096-4262-AFBA-9B357B1B703A}|WarehouseTracker.Business\\WarehouseTracker.Business.csproj|c:\\users\\user\\desktop\\warehousetracker\\warehousetracker.business\\warehousetracker.business.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3786FD86-1096-4262-AFBA-9B357B1B703A}|WarehouseTracker.Business\\WarehouseTracker.Business.csproj|solutionrelative:warehousetracker.business\\warehousetracker.business.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F448E6D8-92A2-49AF-92C6-A5EEDC1DAA61}|WarehouseTracker.Data\\WarehouseTracker.Data.csproj|c:\\users\\user\\desktop\\warehousetracker\\warehousetracker.data\\warehousetracker.data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F448E6D8-92A2-49AF-92C6-A5EEDC1DAA61}|WarehouseTracker.Data\\WarehouseTracker.Data.csproj|solutionrelative:warehousetracker.data\\warehousetracker.data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\WarehouseTracker\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "C:\\Users\\user\\Desktop\\WarehouseTracker\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAAAHkAAABjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-04-14T14:01:48.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BoxManagementForm.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.WinForms\\Forms\\BoxManagementForm.cs",
+              "RelativeDocumentMoniker": "WarehouseTracker.WinForms\\Forms\\BoxManagementForm.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.WinForms\\Forms\\BoxManagementForm.cs",
+              "RelativeToolTip": "WarehouseTracker.WinForms\\Forms\\BoxManagementForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T12:10:37.275Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ShipmentStatusForm.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.WinForms\\Forms\\ShipmentStatusForm.cs",
+              "RelativeDocumentMoniker": "WarehouseTracker.WinForms\\Forms\\ShipmentStatusForm.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.WinForms\\Forms\\ShipmentStatusForm.cs",
+              "RelativeToolTip": "WarehouseTracker.WinForms\\Forms\\ShipmentStatusForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T12:10:46.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.WinForms\\Program.cs",
+              "RelativeDocumentMoniker": "WarehouseTracker.WinForms\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.WinForms\\Program.cs",
+              "RelativeToolTip": "WarehouseTracker.WinForms\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T12:25:33.532Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.API\\Program.cs",
+              "RelativeDocumentMoniker": "WarehouseTracker.API\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.API\\Program.cs",
+              "RelativeToolTip": "WarehouseTracker.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T12:20:47.236Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApiClient.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.WinForms\\Services\\ApiClient.cs",
+              "RelativeDocumentMoniker": "WarehouseTracker.WinForms\\Services\\ApiClient.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.WinForms\\Services\\ApiClient.cs",
+              "RelativeToolTip": "WarehouseTracker.WinForms\\Services\\ApiClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T12:10:54.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProductListForm.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.WinForms\\Forms\\ProductListForm.cs",
+              "RelativeDocumentMoniker": "WarehouseTracker.WinForms\\Forms\\ProductListForm.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.WinForms\\Forms\\ProductListForm.cs [Tasar\u0131m]",
+              "RelativeToolTip": "WarehouseTracker.WinForms\\Forms\\ProductListForm.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T12:24:31.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.WinForms\\Forms\\MainForm.cs",
+              "RelativeDocumentMoniker": "WarehouseTracker.WinForms\\Forms\\MainForm.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.WinForms\\Forms\\MainForm.cs",
+              "RelativeToolTip": "WarehouseTracker.WinForms\\Forms\\MainForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T12:10:23.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SeedData.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.Data\\Seed\\SeedData.cs",
+              "RelativeDocumentMoniker": "WarehouseTracker.Data\\Seed\\SeedData.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.Data\\Seed\\SeedData.cs",
+              "RelativeToolTip": "WarehouseTracker.Data\\Seed\\SeedData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T12:08:00.439Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BoxManagementForm.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.WinForms\\Forms\\BoxManagementForm.cs",
+              "RelativeDocumentMoniker": "WarehouseTracker.WinForms\\Forms\\BoxManagementForm.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.WinForms\\Forms\\BoxManagementForm.cs [Tasar\u0131m]",
+              "RelativeToolTip": "WarehouseTracker.WinForms\\Forms\\BoxManagementForm.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T12:26:07.195Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BoxStatus.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.Entities\\Enums\\BoxStatus.cs",
+              "RelativeDocumentMoniker": "WarehouseTracker.Entities\\Enums\\BoxStatus.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.Entities\\Enums\\BoxStatus.cs",
+              "RelativeToolTip": "WarehouseTracker.Entities\\Enums\\BoxStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T12:06:37.255Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductListForm.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.WinForms\\Forms\\ProductListForm.cs",
+              "RelativeDocumentMoniker": "WarehouseTracker.WinForms\\Forms\\ProductListForm.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.WinForms\\Forms\\ProductListForm.cs",
+              "RelativeToolTip": "WarehouseTracker.WinForms\\Forms\\ProductListForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T12:10:31.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MainForm.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.WinForms\\Forms\\MainForm.cs",
+              "RelativeDocumentMoniker": "WarehouseTracker.WinForms\\Forms\\MainForm.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.WinForms\\Forms\\MainForm.cs [Tasar\u0131m]",
+              "RelativeToolTip": "WarehouseTracker.WinForms\\Forms\\MainForm.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T12:23:52.007Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.API\\appsettings.json",
+              "RelativeDocumentMoniker": "WarehouseTracker.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.API\\appsettings.json",
+              "RelativeToolTip": "WarehouseTracker.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-14T12:21:10.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ShipmentController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.API\\Controllers\\ShipmentController.cs",
+              "RelativeDocumentMoniker": "WarehouseTracker.API\\Controllers\\ShipmentController.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.API\\Controllers\\ShipmentController.cs",
+              "RelativeToolTip": "WarehouseTracker.API\\Controllers\\ShipmentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T12:10:05.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BoxesController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.API\\Controllers\\BoxesController.cs",
+              "RelativeDocumentMoniker": "WarehouseTracker.API\\Controllers\\BoxesController.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.API\\Controllers\\BoxesController.cs",
+              "RelativeToolTip": "WarehouseTracker.API\\Controllers\\BoxesController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwDQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T12:09:57.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.API\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "WarehouseTracker.API\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.API\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "WarehouseTracker.API\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T12:09:49.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BoxService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.Business\\Services\\BoxService.cs",
+              "RelativeDocumentMoniker": "WarehouseTracker.Business\\Services\\BoxService.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.Business\\Services\\BoxService.cs",
+              "RelativeToolTip": "WarehouseTracker.Business\\Services\\BoxService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwBIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T12:09:22.255Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IBoxService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.Business\\Services\\IBoxService.cs",
+              "RelativeDocumentMoniker": "WarehouseTracker.Business\\Services\\IBoxService.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.Business\\Services\\IBoxService.cs",
+              "RelativeToolTip": "WarehouseTracker.Business\\Services\\IBoxService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T12:09:14.236Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.Business\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "WarehouseTracker.Business\\Services\\ProductService.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.Business\\Services\\ProductService.cs",
+              "RelativeToolTip": "WarehouseTracker.Business\\Services\\ProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T12:09:08.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.Business\\Services\\IProductService.cs",
+              "RelativeDocumentMoniker": "WarehouseTracker.Business\\Services\\IProductService.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.Business\\Services\\IProductService.cs",
+              "RelativeToolTip": "WarehouseTracker.Business\\Services\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T12:09:03.348Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "BoxRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.Data\\Repositories\\BoxRepository.cs",
+              "RelativeDocumentMoniker": "WarehouseTracker.Data\\Repositories\\BoxRepository.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.Data\\Repositories\\BoxRepository.cs",
+              "RelativeToolTip": "WarehouseTracker.Data\\Repositories\\BoxRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T12:08:46.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IBoxRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.Data\\Repositories\\IBoxRepository.cs",
+              "RelativeDocumentMoniker": "WarehouseTracker.Data\\Repositories\\IBoxRepository.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.Data\\Repositories\\IBoxRepository.cs",
+              "RelativeToolTip": "WarehouseTracker.Data\\Repositories\\IBoxRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T12:08:40.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.Data\\Repositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "WarehouseTracker.Data\\Repositories\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.Data\\Repositories\\ProductRepository.cs",
+              "RelativeToolTip": "WarehouseTracker.Data\\Repositories\\ProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T12:08:27.694Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.Data\\Repositories\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "WarehouseTracker.Data\\Repositories\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.Data\\Repositories\\IProductRepository.cs",
+              "RelativeToolTip": "WarehouseTracker.Data\\Repositories\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T12:08:34.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.Data\\Context\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "WarehouseTracker.Data\\Context\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.Data\\Context\\AppDbContext.cs",
+              "RelativeToolTip": "WarehouseTracker.Data\\Context\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T12:07:54.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ShipmentSummaryDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.Entities\\DTOs\\ShipmentSummaryDto.cs",
+              "RelativeDocumentMoniker": "WarehouseTracker.Entities\\DTOs\\ShipmentSummaryDto.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.Entities\\DTOs\\ShipmentSummaryDto.cs",
+              "RelativeToolTip": "WarehouseTracker.Entities\\DTOs\\ShipmentSummaryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T12:07:34.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "UpdateBoxStatusRequest.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.Entities\\DTOs\\UpdateBoxStatusRequest.cs",
+              "RelativeDocumentMoniker": "WarehouseTracker.Entities\\DTOs\\UpdateBoxStatusRequest.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.Entities\\DTOs\\UpdateBoxStatusRequest.cs",
+              "RelativeToolTip": "WarehouseTracker.Entities\\DTOs\\UpdateBoxStatusRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T12:07:28.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AssignProductRequest.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.Entities\\DTOs\\AssignProductRequest.cs",
+              "RelativeDocumentMoniker": "WarehouseTracker.Entities\\DTOs\\AssignProductRequest.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.Entities\\DTOs\\AssignProductRequest.cs",
+              "RelativeToolTip": "WarehouseTracker.Entities\\DTOs\\AssignProductRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T12:07:22.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "BoxDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.Entities\\DTOs\\BoxDto.cs",
+              "RelativeDocumentMoniker": "WarehouseTracker.Entities\\DTOs\\BoxDto.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.Entities\\DTOs\\BoxDto.cs",
+              "RelativeToolTip": "WarehouseTracker.Entities\\DTOs\\BoxDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T12:07:15.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ProductDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.Entities\\DTOs\\ProductDto.cs",
+              "RelativeDocumentMoniker": "WarehouseTracker.Entities\\DTOs\\ProductDto.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.Entities\\DTOs\\ProductDto.cs",
+              "RelativeToolTip": "WarehouseTracker.Entities\\DTOs\\ProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T12:07:07.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.Entities\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "WarehouseTracker.Entities\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.Entities\\Models\\Product.cs",
+              "RelativeToolTip": "WarehouseTracker.Entities\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T12:06:45.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Box.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.Entities\\Models\\Box.cs",
+              "RelativeDocumentMoniker": "WarehouseTracker.Entities\\Models\\Box.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.Entities\\Models\\Box.cs",
+              "RelativeToolTip": "WarehouseTracker.Entities\\Models\\Box.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T12:06:52.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ShipmentStatusForm.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.WinForms\\Forms\\ShipmentStatusForm.cs",
+              "RelativeDocumentMoniker": "WarehouseTracker.WinForms\\Forms\\ShipmentStatusForm.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.WinForms\\Forms\\ShipmentStatusForm.cs [Tasar\u0131m]",
+              "RelativeToolTip": "WarehouseTracker.WinForms\\Forms\\ShipmentStatusForm.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T12:26:03.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "WarehouseTracker.Business.csproj",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.Business\\WarehouseTracker.Business.csproj",
+              "RelativeDocumentMoniker": "WarehouseTracker.Business\\WarehouseTracker.Business.csproj",
+              "ToolTip": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.Business\\WarehouseTracker.Business.csproj",
+              "RelativeToolTip": "WarehouseTracker.Business\\WarehouseTracker.Business.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-14T12:08:52.788Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "WarehouseTracker.Data.csproj",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.Data\\WarehouseTracker.Data.csproj",
+              "RelativeDocumentMoniker": "WarehouseTracker.Data\\WarehouseTracker.Data.csproj",
+              "ToolTip": "C:\\Users\\user\\Desktop\\WarehouseTracker\\WarehouseTracker.Data\\WarehouseTracker.Data.csproj",
+              "RelativeToolTip": "WarehouseTracker.Data\\WarehouseTracker.Data.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-14T12:07:47.076Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

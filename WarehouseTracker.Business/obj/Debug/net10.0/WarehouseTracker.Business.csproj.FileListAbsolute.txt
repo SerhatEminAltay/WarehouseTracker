@@ -1,0 +1,17 @@
+C:\Users\user\Desktop\WarehouseTracker\WarehouseTracker.Business\bin\Debug\net10.0\WarehouseTracker.Business.deps.json
+C:\Users\user\Desktop\WarehouseTracker\WarehouseTracker.Business\bin\Debug\net10.0\WarehouseTracker.Business.dll
+C:\Users\user\Desktop\WarehouseTracker\WarehouseTracker.Business\bin\Debug\net10.0\WarehouseTracker.Business.pdb
+C:\Users\user\Desktop\WarehouseTracker\WarehouseTracker.Business\obj\Debug\net10.0\WarehouseTracker.Business.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\WarehouseTracker\WarehouseTracker.Business\obj\Debug\net10.0\WarehouseTracker.Business.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\WarehouseTracker\WarehouseTracker.Business\obj\Debug\net10.0\WarehouseTracker.Business.AssemblyInfo.cs
+C:\Users\user\Desktop\WarehouseTracker\WarehouseTracker.Business\obj\Debug\net10.0\WarehouseTracker.Business.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\WarehouseTracker\WarehouseTracker.Business\obj\Debug\net10.0\WarehouseTracker.Business.dll
+C:\Users\user\Desktop\WarehouseTracker\WarehouseTracker.Business\obj\Debug\net10.0\refint\WarehouseTracker.Business.dll
+C:\Users\user\Desktop\WarehouseTracker\WarehouseTracker.Business\obj\Debug\net10.0\WarehouseTracker.Business.pdb
+C:\Users\user\Desktop\WarehouseTracker\WarehouseTracker.Business\obj\Debug\net10.0\ref\WarehouseTracker.Business.dll
+C:\Users\user\Desktop\WarehouseTracker\WarehouseTracker.Business\bin\Debug\net10.0\WarehouseTracker.Data.dll
+C:\Users\user\Desktop\WarehouseTracker\WarehouseTracker.Business\bin\Debug\net10.0\WarehouseTracker.Entities.dll
+C:\Users\user\Desktop\WarehouseTracker\WarehouseTracker.Business\bin\Debug\net10.0\WarehouseTracker.Data.pdb
+C:\Users\user\Desktop\WarehouseTracker\WarehouseTracker.Business\bin\Debug\net10.0\WarehouseTracker.Entities.pdb
+C:\Users\user\Desktop\WarehouseTracker\WarehouseTracker.Business\obj\Debug\net10.0\WarehouseTracker.Business.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\WarehouseTracker\WarehouseTracker.Business\obj\Debug\net10.0\Warehous.E394E782.Up2Date
